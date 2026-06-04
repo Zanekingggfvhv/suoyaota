@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.serenity_cache/
+*.json
+!quant_factors/capabilities/*.json
+.env
+.DS_Store
+Thumbs.db
